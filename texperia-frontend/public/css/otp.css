@@ -1,0 +1,33 @@
+.card-registration .select-input.form-control[readonly]:not([disabled]) {
+    font-size: 1rem;
+    line-height: 2.15;
+    padding-left: .75em;
+    padding-right: .75em;
+    }
+    .card-registration .select-arrow {
+    top: 13px;
+    }
+    .gradient{
+        background-image: repeating-radial-gradient(ellipse at 5% 100%,rgb(29, 194, 29) 30%,green 50%);
+    }
+    .otp_input input{
+        width: 15%;
+        height: 50px;
+        text-align: center;
+        font-size: 20px;
+        font-weight: 600;
+        margin-top: 10px;
+        
+    }
+    .container{
+        width: 60%;
+    }
+    @media screen and (max-width:700px) {
+        .otp_input input{
+            width: 15%;
+        }
+        .container{
+            width: 100%;
+        }
+       
+    }

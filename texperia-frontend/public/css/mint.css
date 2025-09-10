@@ -1,0 +1,43 @@
+
+
+body {
+    background:repeating-radial-gradient(circle at 50% 50%, #3BFF4F 30%, #00B312 60%);
+   
+}
+.page-wrap {
+    min-height: 100vh;
+}
+.display-1{
+   margin-left: 80px; 
+   margin-top: -20px;
+   opacity: .69; 
+    font-size: 650px; 
+    color: white; 
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.heading{
+    font-size: 30px;
+    margin-left:460px;
+    margin-bottom: -90px;
+}
+.lead{
+    font-size: 30px;
+    margin-left:460px;
+    margin-top: -40px;
+}
+.button{
+    font-size: 30px;
+    margin-left:560px;
+    margin-top:200px ;
+}
+
+@media only screen and (min-width: 200px) and (max-width:800px) {
+    .display-1{
+        margin-left:10px; 
+      
+         font-size: 200px; 
+         color: white; 
+         font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     }
+  
+  }

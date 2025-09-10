@@ -1,0 +1,224 @@
+hr {
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 40px;
+}
+
+form {
+    margin-left: 8%;
+    margin-right: 8%;
+
+
+}
+
+#submit-button {
+    margin-left: 45%;
+}
+
+#read-more-button {
+    margin-top: 5%;
+    margin-left: 46%;
+}
+
+
+#work-section {
+    margin-top: 600px;
+    margin-left: 8%;
+    margin-right: 8%;
+
+
+}
+
+.work-section {
+    justify-content: space-evenly;
+}
+
+
+.hero-image {
+    width: 100%;
+    height: 500px;
+    display: flex;
+}
+
+.background-image {
+    width: 40%;
+    height: 250px;
+    background-image: url('../../../public/images/Home page image/tech.jpg');
+    opacity: 0.6;
+    background-size: cover;
+
+}
+
+.background-image-1 {
+    width: 40%;
+    height: 250px;
+    background-image: url('../../../public/images/Home page image/te.jpg');
+    opacity: 0.6;
+    background-size: cover;
+
+}
+
+.background-image-2 {
+    width: 25%;
+    height: 180px;
+    background-image: url("../../../public/images/Home page image/k.jpg");
+    opacity: 0.6;
+    background-size: cover;
+
+}
+
+.background-image-3 {
+    width: 30%;
+    height: 300px;
+    background-image: url("../../../public/images/Home page image/sh.jpg");
+    opacity: 0.6;
+    background-size: cover;
+
+}
+
+.background-image-4 {
+    width: 40%;
+    height: 250px;
+    background-image: url("../../../public/images/Home page image/pk.jpg");
+    opacity: 0.6;
+    background-size: cover;
+
+}
+
+.background-image-5 {
+    width: 22.9%;
+    height: 250px;
+    background-image: url("../../../public/images/Home page image/sh.jpg");
+    opacity: 0.6;
+    position: absolute;
+    top: 249.5px;
+    background-size: cover;
+
+
+}
+
+.background-image-6 {
+    width: 22.9%;
+    height: 250px;
+    background-image: url("../../../public/images/Home page image/kk.jpg");
+    opacity: 0.6;
+    position: absolute;
+    background-size: cover;
+    top: 250px;
+    left: 303px;
+    background-size: cover;
+}
+
+.background-image-7 {
+    width: 14.3%;
+    height: 319.5px;
+    background-image: url("../../../public/images/Home page image/r.webp");
+    opacity: 0.6;
+    background-size: cover;
+    position: absolute;
+    top: 180px;
+    left: 606px;
+    background-size: cover;
+}
+
+.background-image-8 {
+    width: 17.1%;
+    height: 200px;
+    background-image: url("../../../public/images/Home page image/k.jpg");
+    opacity: 0.6;
+    background-size: cover;
+    position: absolute;
+    top: 300px;
+    left: 795px;
+    background-size: cover;
+}
+
+.background-image-9 {
+    width: 22.9%;
+    height: 250px;
+    background-image: url("../../../public/images/Home page image/am.jpg");
+    opacity: 0.6;
+    background-size: cover;
+    position: absolute;
+    top: 250px;
+    right: 0px;
+    background-size: cover;
+}
+
+.hero-text {
+    text-align: center;
+    position: relative;
+    top: -350px;
+    font-weight: 500px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    opacity: 0.9;
+}
+
+.icon {
+    font-size: 40px;
+}
+
+.nav-element {
+    justify-content: space-evenly;
+}
+
+.card-title {
+    text-align: center;
+}
+.card{
+    width: 90%;
+}
+
+.banner-color {
+    width: 100%;
+    height: 200px;
+    background-color: black;
+}
+
+.display-1{
+    font-size: 50px;
+    color: #ffff;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.lead {
+    font-size: 20px;
+    color: #ffff;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.clint {
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.clint-img {
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    padding-top: 70px;
+box-shadow: 5px 5px 10px 3px rgb(162, 157, 157);
+border-radius: 10px;
+
+}
+a{
+    text-decoration: none;
+}
+@media  screen and (min-width:200px) and (max-width:700px) {
+    .banner-color{
+        width: 100%;
+        height: 150px;
+    }
+    .display-1{
+        font-size: 15px;
+    }
+    .lead{
+        font-size: 13px;
+    }
+    .clint-img {
+       
+       
+    }
+}

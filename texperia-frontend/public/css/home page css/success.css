@@ -1,0 +1,29 @@
+.card-registration .select-input.form-control[readonly]:not([disabled]) {
+    font-size: 1rem;
+    line-height: 2.15;
+    padding-left: .75em;
+    padding-right: .75em;
+    }
+    .card-registration .select-arrow {
+    top: 13px;
+    }
+    .gradient{
+        background-image: repeating-radial-gradient(ellipse at 10% 100%,rgb(29, 194, 29) 30%,green 50%);
+    }
+   .success-icon{
+    font-size: 50px;
+    color: green;
+   margin: 30px;
+text-align: center;  
+   }
+   .success-body{
+    width: 75%;
+    margin: auto;
+   }
+   @media screen and (max-width:700px) {
+    .success-body{
+        width: 100%;
+       
+       
+       }
+   }
